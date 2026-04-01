@@ -19,7 +19,7 @@
 
 # Connect with me
 - LinkedIn: www.linkedin.com/in/faith-kioko011
-- Email: fayytech@gmai.com
+- Email: fayytech@gmail.com
 
 <!--
 **fayy-tech/fayy-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
